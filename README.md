@@ -12,4 +12,4 @@ npx next start -p 3007
 
 Open [http://localhost:3007](http://localhost:3007) with your browser to see the result.
 
-Or go to [http://csci331vm.cs.montana.edu:3007/](http://csci331vm.cs.montana.edu:3007/) if connected to the VPN.
+Or go to [https://csci-331-secret-url-robert.vercel.app/](https://csci-331-secret-url-robert.vercel.app/) if connected to the VPN.
